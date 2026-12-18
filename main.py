@@ -9,7 +9,7 @@ LISTING = (
     "late - my alarm snoozed me, my train ghosted me, and my "
     "coffee filed for divorce.' Save favourites, schedule a "
     "follow-up, and send it before the meeting starts. Download "
-    "Late Again? and arrive late, but legendary."
+    "Late Again? today and arrive late, but legendary."
 )
 
 
